@@ -1,12 +1,7 @@
 Welcome to the evegant wiki!
 
-# Design
-
-General idea: production planner/tracker
-
-
 ## What it does
-* Help to calculate acutal profits/price of manufactured item
+* Help to calculate acutal/teretical profits/price of manufactured item
 * Help to plan logistics - how much to buy, how much of volume to transport, how often to login
 
 ## How
