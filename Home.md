@@ -4,6 +4,13 @@ Welcome to the evegant wiki!
 * Help to calculate acutal/teretical profits/price of manufactured item
 * Help to plan logistics - how much to buy, how much of volume to transport, how often to login
 
+## Views
+* Production line graph: nodes are jobs and connections are transportation/use
+* Production line stats table: rows are inputs, outputs, groups and totals. Colums are prices, volumes, ammouts
+* Jobs gant chart: x - time, y - jobs
+* Character schedule: movement and job starts
+* Job report table: 
+
 ## How
 * Production tasks can be specified by time, input resource amount, output resource amount
 * Production visualization with graph, original icons
