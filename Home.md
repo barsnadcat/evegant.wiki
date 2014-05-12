@@ -5,7 +5,6 @@ Welcome to the evegant wiki!
 * Help to plan logistics - how much to buy, how much of volume to transport, how often to login
 
 ## How
-* Each document starts from defining main production process. Graph extension restricted to leafs only
 * Production tasks can be specified by time, input resource amount, output resource amount
 * Production visualization with graph, original icons
 * Profit calculation based on prices from EVE-CENTRAL
