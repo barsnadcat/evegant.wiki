@@ -4,7 +4,12 @@ Welcome to the evegant wiki!
 
 General idea: production planner/tracker
 
-## Key features
+
+## What it does
+* Help to calculate acutal profits/price of manufactured item
+* Help to plan logistics - how much to buy, how much of volume to transport, how often to login
+
+## How
 * Each document starts from defining main production process. Graph extension restricted to leafs only
 * Production tasks can be specified by time, input resource amount, output resource amount
 * Production visualization with graph, original icons
