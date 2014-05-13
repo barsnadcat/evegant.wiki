@@ -7,9 +7,12 @@ Welcome to the evegant wiki!
 ## Views
 * Production line graph: nodes are jobs and connections are transportation/use
 * Production line stats table: rows are inputs, outputs, groups and totals. Colums are prices, volumes, ammouts
+
+Requeires account:
+* Active jobs table
+* Stokpile stauts table
 * Jobs gant chart: x - time, y - jobs
-* Character schedule: movement and job starts
-* Job report table: 
+* Job report table
 
 ## How
 * Production tasks can be specified by time, input resource amount, output resource amount
