@@ -9,15 +9,16 @@ Welcome to the evegant wiki!
 * Does not help to find stations/moons good for manufacturing
 * Does not help to manage trade
 
-## Views
+## Production line view
 * Production line graph: nodes are jobs and connections are transportation/use
 * Production line stats table: rows are inputs, outputs, groups and totals. Colums are prices, volumes, ammouts
 
-Requeires account:
-* Active jobs table
-* Stokpile stauts table
-* Jobs gant chart: x - time, y - jobs
+## Active jobs view
+* Current jobs table
 * Job report table
+
+## Stokpile stauts
+* Per factory stockpile status, with dayly/weekly/monthly active jobs imput requirements
 
 ## How
 * Production tasks can be specified by time, input resource amount, output resource amount
