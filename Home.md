@@ -4,7 +4,7 @@ Welcome to the evegant wiki!
 * Help to calculate acutal/teretical profits/price of manufactured item
 * Help to plan logistics - how much to buy, how much of volume to transport, how often to login
 
-## What it doese not
+## What it does not
 * Does not help to find out what is profitable to manufacture
 * Does not help to find stations/moons good for manufacturing
 * Does not help to manage trade
