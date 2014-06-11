@@ -9,7 +9,7 @@ Welcome to the evegant wiki!
 * Does not help to find stations/moons good for manufacturing
 * Does not help to manage trade
 
-## Production line view
+## [[Production line view]]
 * Production line graph: nodes are jobs and connections are transportation/use
 * Production line stats table: rows are inputs, outputs, groups and totals. Colums are prices, volumes, ammouts
 
