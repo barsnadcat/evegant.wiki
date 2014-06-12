@@ -20,6 +20,11 @@ Welcome to the evegant wiki!
 ## Stokpile stauts
 * Per factory stockpile status, with dayly/weekly/monthly active jobs imput requirements
 
+## Dependencies
+
+* PyQT 5
+* Python 3
+
 ## How
 * Production tasks can be specified by time, input resource amount, output resource amount
 * Production visualization with graph, original icons
