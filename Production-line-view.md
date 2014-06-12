@@ -6,8 +6,8 @@ Consists of 3 areas:
 2. In center - production line graph with root item to the right
 3. At bottom - production status table
 
-Use cases:
+## Use cases:
 
-## Add new production line
+### Add new production line
 
-## Extend production line
+### Extend production line
