@@ -1,14 +1,14 @@
 Production scheme:
-   BPO
-   BPC
-   Refining data
-   Copying data
-   Invention data
-   PI schematics
-   Reactions?
+* BPO
+* BPC
+* Refining data
+* Copying data
+* Invention data
+* PI schematics
+* Reactions?
 
 Production process:
-   Production scheme + with place, worker and number of runs
+* Production scheme + with place, worker and number of runs
 
 Production line:
-   Graph of production processes
+* Graph of production processes
