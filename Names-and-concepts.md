@@ -1,4 +1,4 @@
-Production scheme:
+### Production scheme:
 
 Contains:
 * Inputs
@@ -13,8 +13,8 @@ Represents:
 * PI schematics
 * Reactions?
 
-Production process:
+### Production process:
 * Production scheme + with place, worker and number of runs
 
-Production line:
+### Production line:
 * Graph of production processes
