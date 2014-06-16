@@ -1,4 +1,10 @@
 Production scheme:
+
+Contains:
+* Inputs
+* Outputs
+
+Represents:
 * BPO
 * BPC
 * Refining data
