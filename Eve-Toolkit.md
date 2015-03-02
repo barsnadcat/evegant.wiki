@@ -3,5 +3,6 @@ Eve toolkit
 
 [Static Data Export](https://developers.eveonline.com/resource/static-data-export)
 
-* MSSQL Data base 
+* MSSQL data base 
+* SQLite data base
 * Yamal files
