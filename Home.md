@@ -24,6 +24,7 @@ Welcome to the evegant wiki!
 
 * PyQT 5
 * Python 3
+* [[Eve Toolkit]]
 
 ## How
 * Production tasks can be specified by time, input resource amount, output resource amount
