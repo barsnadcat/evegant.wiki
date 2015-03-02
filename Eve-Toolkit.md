@@ -8,3 +8,5 @@
 * MSSQL data base 
 * SQLite data base
 * Yamal files
+
+Converting MSSQL data dump to SQLite
