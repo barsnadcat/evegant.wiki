@@ -10,3 +10,6 @@
 * Yamal files
 
 Converting MSSQL data dump to SQLite
+
+1. [Instal SQL Server Express with Tools] (http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/sql-server-express.aspx)
+2. Restore *.bak file
