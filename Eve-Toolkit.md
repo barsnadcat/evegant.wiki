@@ -13,3 +13,4 @@ Converting MSSQL data dump to SQLite
 
 1. [Instal SQL Server Express with Tools] (http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/sql-server-express.aspx)
 2. Restore *.bak file
+3. Run [Converter] (http://www.codeproject.com/Articles/26932/Convert-SQL-Server-DB-to-SQLite-DB)
