@@ -12,10 +12,13 @@ Function:
 
 Each node can be manual or automatic.
 
-Manual node can be specified by any value:
+Manual node run count can be specified
+All secondary values updated automatically:
 * run count/time
 * output count/volume
 * inputs count/volume
+* total inputs volume
+* total outputs volume
 
 Automatic nodes adjust run count by following algorithm:
 
