@@ -1,4 +1,4 @@
-# Production line view
+# Line view
 
 Is graph: nodes - processes, lines output to input connections
 
@@ -28,6 +28,6 @@ It is iterative - like excel cyclic formula solving
 
 ## Use cases:
 
-### Add new production line
+### Add new line
 
-### Extend production line
+### Extend line
