@@ -35,6 +35,6 @@ Job - real production - overview, i.e implementation of line, with real data fro
 ## How
 * Production tasks are specified by runs
 * Production visualization with graph, original icons
-* Profit calculation based on prices from EVE-CENTRAL
+* Profit calculation based on prices from [[EVE-CENTRAL]]
 * Production summary table: what to buy, how much volume, what profit will be, how long it will take
 * Actual production profits: you can select completed job, and it will try to fetch prices of all inputs, price at which production was sold, and calculate actual profit.
