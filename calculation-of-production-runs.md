@@ -19,9 +19,9 @@ Building system of equations, where Refine runs is x1, and Blueprint runs is x2.
 
 Solving with numpy:
 
-    >>> a = numpy.array([[50, -10], [0, 3]])
+    >>> a = numpy.array([[50, -10], [0, 1]])
     >>> b = numpy.array([100, 3])
     >>> x = numpy.linalg.solve(a, b)
     >>> x
-    array([ 2.2,  1. ])
+    array([ 2.6,  3. ])
 
