@@ -7,7 +7,6 @@ Welcome to the evegant wiki!
 * Does not help to find out what is profitable to manufacture
 * Does not help to find stations/moons good for manufacturing
 * Does not manage trade
-* Does not manage logistics
 
 ## [[Line view]]
 
@@ -32,6 +31,7 @@ Job - real production - overview, i.e implementation of line, with real data fro
 * [[Eve Toolkit]]
 * PyQT 5
 * PyYaml
+* numpy (only 32 bit version available as installer for windows)
 
 ## How
 * Production tasks are specified by runs
@@ -39,3 +39,4 @@ Job - real production - overview, i.e implementation of line, with real data fro
 * Profit calculation based on prices from [[EVE-CENTRAL]]
 * Production summary table: what to buy, how much volume, what profit will be, how long it will take
 * Actual production profits: you can select completed job, and it will try to fetch prices of all inputs, price at which production was sold, and calculate actual profit.
+* Automatic [[calculation of production runs]] needed for main production using numpy
