@@ -28,9 +28,10 @@ Job - real production - overview, i.e implementation of line, with real data fro
 
 ## Dependencies
 
-* PyQT 5
 * Python 3
 * [[Eve Toolkit]]
+* PyQT 5
+* PyYaml
 
 ## How
 * Production tasks are specified by runs
