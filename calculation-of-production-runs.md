@@ -25,3 +25,7 @@ Solving with numpy:
     >>> x
     array([ 2.6,  3. ])
 
+But, this approach does not meets requirement - we can not have less resources than production needs.
+
+And actually this is classical task for linear programming.
+
