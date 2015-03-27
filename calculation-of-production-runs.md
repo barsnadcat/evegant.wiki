@@ -38,6 +38,8 @@ Subject to:
     x1 * -50 + x2 * 10 <= -100
     x1 * 0  + x2 * -1  <= -3
 
+(Since, standard form for linear programming requires constraints to be in form a1x1 + a2x2 <= b, we need t0 multiply by -1 both parts of our equations x1 * 50 + x2 * -10 >= 100)
+
 Solving with scipy:
 
     >>> c = [1, 1]
