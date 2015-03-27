@@ -29,3 +29,26 @@ But, this approach does not meets requirement - we can not have less resources t
 
 And actually this is classical task for linear programming.
 
+We need to minimize production runs:
+
+    f = x + y
+
+Subject to:
+
+    x1 * -50 + x2 * 10 <= -100
+    x1 * 0  + x2 * -1  <= -3
+
+Solving with scipy:
+
+    >>> c = [1, 1]
+    >>> b = [-100, -3]
+    >>> A = [[-50, 10], [0, -1]]
+    >>> res = scipy.optimize.linprog(c, A, b)
+    >>> res
+     success: True
+         fun: 5.5999999999999996
+       slack: array([ 0.,  0.])
+      status: 0
+     message: 'Optimization terminated successfully.'
+           x: array([ 2.6,  3. ])
+         nit: 2
