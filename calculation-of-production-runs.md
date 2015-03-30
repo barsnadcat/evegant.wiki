@@ -54,3 +54,47 @@ Solving with scipy:
      message: 'Optimization terminated successfully.'
            x: array([ 2.6,  3. ])
          nit: 2
+
+Previous approach fails for following case:
+
+    >>> c = [1, 1]
+    >>> bub = [-22222, -8000, -2444, -500]
+    >>> Aub = [[-85, -107], [-34, -213], [0, -107], [-85, 0]]
+    >>> from scipy.optimize import linprog
+    >>> linprog(c, Aub, bub)
+         nit: 7
+         fun: 1.3642420526593924e-12
+           x: nan
+     success: False
+      status: 2
+     message: 'Optimzation failed. Unable to find a feasible starting point.'
+
+Any way this approach is hard to implement with arbitrary processes with runs set manually,
+following approach works, and easily support multiple manual processes with arbitrary runs set.
+
+We include all processes into equations, but add additional constraints for manual processes:
+
+    Minimize x + y + z subject to:
+    22222 * x - 85 * y - 107 * z <= 0
+    8000 * x - 34 * y - 213 * z <= 0
+    2444 * x - 107 * z <= 0
+    500 * x - 85 * y <= 0
+    x = 10
+
+So inequality constraints are amount of missing resources, and equality constraints - number of manually set runs. 
+
+Solution with scipy.optimize.linprog:
+
+    >>> c = [1, 1, 1]
+    >>> Aub = [[22222, -85, -107], [8000, -34, -213], [2444, 0, -107], [500, -85, 0]]
+    >>> bub = [0, 0, 0, 0]
+    >>> Aeq = [[1, 0, 0]]
+    >>> beq = [10]
+    >>> linprog(c, Aub, bub, Aeq, beq)
+         nit: 3
+         fun: 2098.9169873556903
+           x: array([   10.        ,    58.82352941,  2030.09345794])
+     success: True
+      status: 0
+     message: 'Optimization terminated successfully.'
+       slack: array([      0.        ,  354409.90654206,  192780.        ,       0.        ])
