@@ -10,6 +10,13 @@ Consists of 3 areas:
 
 Function:
 
+* Switching manual/automatic
+* Adjusting run count
+* Deleting process
+* Setting place
+* Setting character
+* Editing blueprint
+
 Each node can be manual or automatic.
 
 Manual node run count can be specified
@@ -20,10 +27,5 @@ All secondary values updated automatically:
 * total inputs volume
 * total outputs volume
 
-[calculation of production runs](Automatic nodes adjust run count)
+[Automatic nodes adjust run count](calculation of production runs)
 
-## Use cases:
-
-### Add new line
-
-### Extend line
