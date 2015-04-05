@@ -98,3 +98,7 @@ Solution with scipy.optimize.linprog:
       status: 0
      message: 'Optimization terminated successfully.'
        slack: array([      0.        ,  354409.90654206,  192780.        ,       0.        ])
+
+
+Works fine. But there is one problem. Linear programs output solution in real numbers, but I need integer numbers. For now, I just round them - it causes some imbalance. 
+Apparently integer linear programs are considerably harder to solve!
