@@ -20,7 +20,7 @@ All secondary values updated automatically:
 * total inputs volume
 * total outputs volume
 
-Automatic nodes adjust run count
+Automatic nodes adjust run count [[calculation of production runs]]
 
 ## Use cases:
 
