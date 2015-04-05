@@ -20,11 +20,7 @@ All secondary values updated automatically:
 * total inputs volume
 * total outputs volume
 
-Automatic nodes adjust run count by following algorithm:
-
-It is iterative - like excel cyclic formula solving
-
-<http://billmill.org/pymag-trees/>
+Automatic nodes adjust run count
 
 ## Use cases:
 
